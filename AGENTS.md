@@ -23,3 +23,12 @@ Este repositório é **público**, mas o manual empresarial `github-governance` 
 - Para alterações de produto, preferir Issue → branch de trabalho → Pull Request → build/teste pertinente → revisão. Não mesclar alterações críticas sem autorização; não assumir que `main` corresponde à última candidata de desenvolvimento.
 - Não apagar branches, reescrever histórico, trocar licença/visibilidade, criar gastos, acessar segredos ou redistribuir material de terceiros sem autorização específica.
 - Após cada trabalho registrar: objetivo, arquivos, commits/PR, testes executados ou não, riscos e próxima ação. Não afirmar resultado que não foi verificado.
+
+## Regras de entrega
+
+### Entrega completa da família 98
+
+- Preserve o APK independente deste projeto, seu package ID e os dados nas atualizações.
+- Para uma entrega completa, atualize o commit deste projeto em `suite98/sources.json` e execute `python3 tools/build_all.py` no repositório Suíte 98. O resultado deve incluir oito APKs individuais, um APK integrado e o manifesto de hashes. Uma compilação isolada serve ao desenvolvimento, mas não substitui essa entrega completa.
+- Não publique uma build de desenvolvimento como pronta para a Play Store. Mantenha assinatura, evidências e limitações explícitas.
+- Testes de dispositivos são sequenciais; não altere áudio, espelhamento ou dados do telefone sem escopo autorizado.
